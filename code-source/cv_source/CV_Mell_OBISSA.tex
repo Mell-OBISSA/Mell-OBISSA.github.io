@@ -1,0 +1,127 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{charter}
+\usepackage[a4paper,top=0.45cm,bottom=0.35cm,left=1.1cm,right=1.1cm]{geometry}
+\usepackage{graphicx}
+\usepackage[nolinks]{qrcode}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{microtype}
+\usepackage[colorlinks=true,urlcolor=navy,linkcolor=navy,pdftitle={CV Mell Florda OBISSA},pdfauthor={Mell Florda OBISSA}]{hyperref}
+
+\renewcommand{\small}{\fontsize{8.6}{10.1}\selectfont}
+\renewcommand{\footnotesize}{\fontsize{7.9}{9.2}\selectfont}
+\renewcommand{\scriptsize}{\fontsize{7.3}{8.6}\selectfont}
+\definecolor{navy}{HTML}{1A3A6B}
+\definecolor{ink}{HTML}{1A1A1A}
+\color{ink}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+% Titres de section : bleu marine, soulignés d'un filet
+\titleformat{\section}{\color{navy}\bfseries\fontsize{10.5}{12}\selectfont}{}{0pt}{}[\vspace{-2.2pt}\color{navy}\titlerule]
+\titlespacing*{\section}{0pt}{2.2pt}{1.6pt}
+
+% Séparateur dans les listes de compétences (modifiable ici)
+\newcommand{\sep}{\ .\ }
+
+% Entrée : poste, structure, dates
+\newcommand{\entry}[3]{\par\vspace{1pt}\noindent\textbf{\small #1}\hfill{\itshape\footnotesize #3}\par\noindent{\itshape\footnotesize #2}\par}
+\newcommand{\stack}[1]{\par\noindent\hspace{0.5em}{\scriptsize Stack : #1}\par}
+% Engagement détaillé (une ligne titre, une ligne description)
+\newcommand{\eng}[4]{\par\vspace{0.5pt}\noindent\textbullet\ \textbf{\small #1}{\itshape\small #2}\hfill{\itshape\footnotesize #3}\par\noindent\hspace{1.1em}{\footnotesize\color{black!80} #4}\par}
+% Engagement compact
+\newcommand{\engc}[2]{\par\noindent\textbf{\small #1\,:} {\small #2}\par}
+\newcommand{\skill}[2]{\par\noindent\textbf{\small #1\,:} {\small #2}\par}
+\setlist[itemize]{leftmargin=1.0em,itemsep=0pt,topsep=1pt,parsep=0pt,partopsep=0pt,label={\textbullet}}
+
+\begin{document}
+
+% ---- En-tête : photo à gauche, identité au centre, QR codes à droite ----
+\noindent
+\begin{minipage}[c]{2.75cm}
+  \includegraphics[width=2.65cm,height=3.35cm]{Photo_cv.jpg}
+\end{minipage}\hfill
+\begin{minipage}[c]{\dimexpr\linewidth-7.9cm\relax}
+  \raggedleft
+  {\color{navy}\bfseries\fontsize{19}{22}\selectfont Mell Florda OBISSA}\par\vspace{3pt}
+  {\bfseries\small Data, BI \& DevOps | futur élève ingénieur en apprentissage (septembre 2027)}\par
+  {\itshape\small BUT3 Sciences des Données | apprenti chez FormaSup Auvergne}\par
+  {\small 06 27 77 91 06 | \href{mailto:mellobissa7@gmail.com}{mellobissa7@gmail.com}}\par
+  {\small \href{https://mell-obissa.github.io}{\textbf{Portfolio : mell-obissa.github.io}}}\par
+  {\small \href{https://github.com/Mell-OBISSA}{github.com/Mell-OBISSA} | \href{https://www.linkedin.com/in/mell-florda-obissa-123981202/}{LinkedIn}}\par
+  {\small Clermont-Ferrand | mobile partout en France | permis B}\par
+\end{minipage}\hspace{0.25cm}
+\begin{minipage}[c]{4.8cm}
+  \centering
+  \begin{minipage}[t]{1.5cm}\centering\qrcode[height=1.45cm]{https://mell-obissa.github.io}\\[1pt]{\scriptsize Portfolio}\end{minipage}\hfill
+  \begin{minipage}[t]{1.5cm}\centering\qrcode[height=1.45cm]{https://www.linkedin.com/in/mell-florda-obissa-123981202/}\\[1pt]{\scriptsize LinkedIn}\end{minipage}\hfill
+  \begin{minipage}[t]{1.5cm}\centering\qrcode[height=1.45cm]{https://github.com/Mell-OBISSA}\\[1pt]{\scriptsize GitHub}\end{minipage}
+\end{minipage}
+
+\vspace{2pt}
+\noindent{\color{navy}\rule{\linewidth}{0.5pt}}
+
+\section*{PROFIL}
+\begin{flushleft}\small\raggedright
+Étudiant en 3e année de BUT Sciences des Données (parcours VCOD, coloration cybersécurité) et apprenti Data, BI \& DevOps, j'administre une plateforme décisionnelle en production : collecte et contrôle des données, entrepôt PostgreSQL, tableaux de bord Superset, droits d'accès et serveur. J'ai appris sur le terrain à comprendre vite un système existant, à le fiabiliser et à le documenter. Pour la rentrée 2027, je prépare un cycle ingénieur en apprentissage et je cherche l'entreprise qui m'accompagnera pendant ces trois ans.
+\end{flushleft}
+
+\section*{MON PROJET POUR SEPTEMBRE 2027}
+\skill{Formation visée}{diplôme d'ingénieur par apprentissage (informatique | data | systèmes d'information), candidatures en cours}
+\skill{Contrat recherché}{apprentissage de 3 ans | septembre 2027 à 2030 | rythme fixé par l'école}
+\skill{Domaines}{data, informatique et systèmes d'information}
+\skill{Missions}{analyse de données et reporting \sep qualité et gouvernance des données \sep tableaux de bord \sep développement et automatisation \sep administration des systèmes et DevOps}
+
+\section*{EXPÉRIENCES PROFESSIONNELLES}
+\entry{Alternant Data, BI \& DevOps}{FormaSup Auvergne | Aubière | CDD puis contrat d'apprentissage}{août 2026 - présent}
+\begin{itemize}\small
+  \item Administration et évolution de la plateforme BI (PostgreSQL, Apache Superset, Docker Compose) qui produit les tableaux de bord des partenaires.
+  \item Qualité des données : chargement nocturne en Python (MariaDB vers PostgreSQL), dédoublonnage des entreprises par SIRET, enrichissement par API (INSEE, SIRET) et contrôles de cohérence.
+  \item Gestion des habilitations : droits par rôle (RBAC) et filtrage des données par partenaire.
+  \item Référent technique interne : support aux utilisateurs, diagnostic d'incidents, sécurisation du serveur et déploiement par intégration continue GitLab.
+\end{itemize}
+\stack{Python \sep PostgreSQL \sep Apache Superset \sep Docker \sep GitLab CI/CD \sep Linux}
+\entry{Stagiaire en data visualisation}{FormaSup Auvergne | Aubière | Stage de BUT2}{avril - juillet 2026}
+\begin{itemize}\small
+  \item Construction des quatre onglets du tableau de bord des partenaires (Université Clermont Auvergne, Clermont School of Business, ISRP).
+  \item Correction des indicateurs clés (taux de rupture recalculé sur les totaux) et jeu de données pivot pour rendre les filtres fiables.
+\end{itemize}
+\entry{Informaticien de bureau}{Startup Mission Étude Constructive | Brazzaville}{mars 2023 - août 2024}
+\begin{itemize}\small
+  \item Gestion du parc informatique, support utilisateur, reporting et automatisation de tâches bureautiques.
+\end{itemize}
+
+\section*{PROJETS \small{(détaillés sur mon portfolio)}}
+\engc{GameScope (BUT3)}{tableaux de bord web en JavaScript (Chart.js) sur le marché du jeu vidéo, backend FastAPI pour les API SteamSpy et CheapShark.}
+\engc{La Guerre des Bots (SAE pentest | BUT3)}{conception d'un challenge de détection de bots, puis résolution de 10 épreuves des autres groupes (cryptographie, injection SQL, JWT, forensic).}
+\engc{Scoring de crédit}{régression logistique et forêt aléatoire sur 1 000 demandes de crédit, AUC de 0,81.}
+\engc{Power BI}{deux tableaux de bord complets (ventes et contrats d'apprentissage) avec Power Query et DAX.}
+
+\section*{FORMATION}
+\entry{BUT Sciences des Données (parcours VCOD | coloration cybersécurité)}{IUT Clermont Auvergne | site d'Aurillac | DUT obtenu (120 ECTS)}{sept. 2024 - août 2027}
+\entry{Licence Banque et Finance Digitales}{École de Haute Technologie (E.H.T) | Brazzaville | semestres validés avec mention}{sept. 2020 - juin 2023}
+\par\vspace{1pt}\noindent\textbf{\small Baccalauréat scientifique}{\itshape\footnotesize\ | Lycée de la Réconciliation | Brazzaville}\hfill{\itshape\footnotesize juillet 2020}\par
+
+\section*{COMPÉTENCES TECHNIQUES}
+\skill{Data \& BI}{Python (Pandas, NumPy, Scikit-learn) \sep R \sep SQL \sep PostgreSQL \sep Power BI (DAX) \sep Apache Superset \sep QGIS}
+\skill{Infrastructure \& DevOps}{Docker Compose \sep Nginx \sep CI/CD GitLab \sep administration Linux \sep RBAC}
+\skill{Développement}{Java (POO) \sep Python (Flask, FastAPI) \sep JavaScript \sep UML}
+\skill{Cybersécurité}{RGPD \sep gestion des droits d'accès \sep cryptographie \sep sécurité des applications web}
+\skill{Bureautique}{Excel avancé (Power Query, macros VBA) \sep LaTeX}
+
+\section*{ENGAGEMENTS}
+\engc{Délégué des apprentis}{parcours VCOD | IUT Clermont Auvergne (déc. 2026 - présent)}
+\engc{Conseil de département}{étudiant élu puis réélu | IUT Clermont Auvergne (oct. 2025 - présent)}
+\engc{Étudiant repère}{accueil des étudiants internationaux | co-animation du séminaire « SOS Stage » (depuis 2025)}
+\engc{Vie associative}{chargé de communication du BDE | AECF | France Alumni Congo (depuis 2025)}
+\par\noindent\raisebox{-0.2em}{\includegraphics[height=0.95em]{Open_badge_UCA.png}}\ \textbf{\small Open Badge UCA\,:} {\small \href{https://moodle2026.uca.fr/badges/badge.php?hash=167ea8bef8e7dbf6c13307c6ba5ef8e97661ad45}{« Ouverture Internationale » Niveau 1} | Université Clermont Auvergne (déc. 2026)}\par
+
+\section*{LANGUES \& CENTRES D'INTÉRÊT}
+\skill{Langues}{Français (natif) \sep Anglais (bases | formation en cours)}
+\skill{Centres d'intérêt}{Géopolitique \sep Biohacking \sep Musique \sep Investissement long terme}
+
+\end{document}

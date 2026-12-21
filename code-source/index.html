@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfolio de Mell Florda OBISSA, étudiant en BUT Sciences des Données et alternant Data, BI et DevOps. Candidat en cycle ingénieur par apprentissage pour septembre 2027." />
+    <script>
+      // Applique le thème avant l'affichage pour éviter un flash blanc
+      ;(function () {
+        var t = localStorage.getItem('theme')
+        if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'sombre' : 'clair'
+        document.documentElement.dataset.theme = t
+      })()
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#141b3d" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://mell-obissa.github.io/" />
+    <meta property="og:title" content="Mell Florda OBISSA | Data, BI et DevOps" />
+    <meta property="og:description" content="Étudiant en BUT Sciences des Données et alternant Data, BI et DevOps. Projets, expérience et parcours." />
+    <meta property="og:image" content="https://mell-obissa.github.io/img/photo.jpg" />
+    <meta name="twitter:card" content="summary" />
+    <title>Mell Florda OBISSA | Portfolio</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
