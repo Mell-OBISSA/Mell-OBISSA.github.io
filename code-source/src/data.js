@@ -15,7 +15,7 @@ export const profil = {
   courriel: 'mellobissa7@gmail.com',
   github: 'https://github.com/Mell-OBISSA',
   linkedin: 'https://www.linkedin.com/in/mell-florda-obissa-123981202/',
-  lieu: 'Clermont-Ferrand | Aurillac',
+  lieu: 'Clermont-Ferrand',
   recherche:
     "Je prépare mon entrée en cycle ingénieur en apprentissage pour septembre 2027. Je cherche donc à la fois une école et une entreprise qui m'accueille pour 3 ans, en data, en informatique ou en systèmes d'information. Je suis mobile partout en France.",
 }

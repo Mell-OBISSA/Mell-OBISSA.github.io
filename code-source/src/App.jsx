@@ -276,9 +276,6 @@ function Recherche() {
               <a className="bouton plein" href={`mailto:${profil.courriel}?subject=${encodeURIComponent(p.sujet)}`}>
                 {p.action}
               </a>
-              <a className="bouton contour" href={profil.cv} target="_blank" rel="noreferrer">
-                Mon CV (PDF)
-              </a>
             </div>
           </article>
         ))}
