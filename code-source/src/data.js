@@ -146,9 +146,29 @@ export const chaine = [
   { titre: 'Tableaux de bord', detail: 'Superset | accès par partenaire' },
 ]
 
-export const categories = ['Tous', 'Data et BI', 'Machine learning', 'Cybersécurité', 'Web et logiciel']
+export const categories = ['Tous', 'Data et BI', 'IoT et industrie', 'Machine learning', 'Cybersécurité', 'Web et logiciel']
 
 export const projets = [
+  {
+    id: 'supervision',
+    titre: 'Supervision de capteurs industriels sécurisée',
+    resume: "Une chaîne complète, des capteurs jusqu'au tableau de bord : mesures en MQTT, automate Modbus, contrôle des données, alertes et sécurité à chaque étape.",
+    categorie: 'IoT et industrie',
+    cadre: 'Projet personnel',
+    image: '/img/supervision-capteurs.png',
+    contexte:
+      "Je voulais partir de la source des données : des mesures qui arrivent en continu depuis des machines, avec les problèmes que ça pose (fausses valeurs, coupures, équipements sans protection). Ma spécialité cybersécurité m'a poussé à sécuriser toute la chaîne, pas seulement à la faire marcher.",
+    fait: [
+      "Simulation de deux pompes (température, vibrations, pression) avec des pannes : surchauffe, dérive lente, balourd, fuite.",
+      "Un automate de circuit de refroidissement en Modbus TCP, et une passerelle qui traduit ses registres en MQTT.",
+      "Un collecteur qui contrôle chaque mesure, l'enregistre dans PostgreSQL et lève les alertes : seuil critique, moyenne glissante, pente pour repérer une dérive avant la panne.",
+      "Sécurité : MQTT chiffré en TLS avec ma propre autorité de certification, un compte et des droits par programme, trois réseaux séparés (automate isolé), base sans port ouvert, journaux.",
+      "Tableau de bord Grafana et analyse de risques menace par menace.",
+    ],
+    resultats: ['8 capteurs supervisés en direct, toute la chaîne lancée en une commande avec Docker', 'Connexions anonymes, fausses mesures et messages rejoués refusés'],
+    outils: ['Python', 'MQTT', 'Modbus TCP', 'PostgreSQL', 'Grafana', 'Docker', 'TLS'],
+    lien: 'https://github.com/Mell-OBISSA/supervision-capteurs-industriels',
+  },
   {
     id: 'powerbi',
     titre: 'Deux tableaux de bord Power BI',
